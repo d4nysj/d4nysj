@@ -4,5 +4,5 @@
 
 📫 Conecta conmigo en LinkedIn: https://www.linkedin.com/in/d4nysj
 
-📫 http://danielsanjuan.com
+📫 https://danielsanjuan.com
 
